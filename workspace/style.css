@@ -1,0 +1,26 @@
+/* 1. 모든 요소 기본 여백 제거*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. 본문 - 가운데 정렬, 너비 제한 */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 16px;
+    background: #4f6f8e;
+}
+
+/* 3. 헤더 영역 - 가운데 정렬 */
+header {
+    text-align: center;
+    padding: 24px 0;
+}
+
+/* 4. 헤더 제목 색상 */
+header h1 {
+    color: #792b2b;
+}
